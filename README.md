@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Lam 👋
 
-<!--
-**ahmddrussalam/ahmddrussalam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring **Full Stack Web Developer** from Jambi, Indonesia.
+I enjoy turning ideas into simple, responsive web apps, and I'm working toward collaborating with teams around the world, remotely.
 
-Here are some ideas to get you started:
+### 🚀 Currently
+- 🌱 Learning **JavaScript** and **React**
+- 🎯 Next up: **Next.js**, **Node.js**, and **REST APIs**
+- 💬 Open to **internships** and **junior remote roles**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,vscode" />
+</p>
+
+### 📫 Let's Connect
+- LinkedIn: https://www.linkedin.com/in/ahmddrussalam
+- Email: ahmaddarussalam202@gmail.com
